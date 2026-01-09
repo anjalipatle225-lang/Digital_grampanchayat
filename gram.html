@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Digital Gram Panchayat</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #0b5ed7;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    background: white;
+    margin: 15px auto;
+    padding: 20px;
+    max-width: 900px;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #0b5ed7;
+}
+
+.scheme {
+    border-left: 5px solid #0b5ed7;
+    padding: 10px;
+    margin: 10px 0;
+    background: #f9f9f9;
+}
+
+.scheme a {
+    color: #0b5ed7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.faq h4 {
+    cursor: pointer;
+    background: #e9ecef;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.faq p {
+    display: none;
+    padding: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #ddd;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Digital Gram Panchayat Portal</h1>
+    <nav>
+        <a href="#schemes">Schemes</a>
+        <a href="#documents">Documents</a>
+        <a href="#links">Gov Websites</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Welcome</h2>
+    <p>
+        This Digital Gram Panchayat portal provides **correct government information**, 
+        **official scheme links**, and **required documentation details** for rural citizens.
+    </p>
+</section>
+
+<section id="schemes">
+    <h2>Government Schemes</h2>
+
+    <div class="scheme">
+        <h3>Pradhan Mantri Awas Yojana (PMAY)</h3>
+        <p>Affordable housing scheme for rural and urban citizens.</p>
+        <a href="https://pmaymis.gov.in/" target="_blank">Official Website</a>
+    </div>
+
+    <div class="scheme">
+        <h3>MGNREGA</h3>
+        <p>Provides 100 days of guaranteed employment to rural households.</p>
+        <a href="https://nrega.nic.in/" target="_blank">Official Website</a>
+    </div>
+
+    <div class="scheme">
+        <h3>Swachh Bharat Mission (Gramin)</h3>
+        <p>Improving sanitation and cleanliness in villages.</p>
+        <a href="https://swachhbharatmission.gov.in/" target="_blank">Official Website</a>
+    </div>
+
+    <div class="scheme">
+        <h3>Ayushman Bharat Yojana</h3>
+        <p>Health insurance coverage up to ₹5 lakh per family.</p>
+        <a href="https://pmjay.gov.in/" target="_blank">Official Website</a>
+    </div>
+</section>
+
+<section id="documents">
+    <h2>Required Documents</h2>
+    <ul>
+        <li>Aadhaar Card</li>
+        <li>Voter ID Card</li>
+        <li>Income Certificate</li>
+        <li>Domicile / Residence Certificate</li>
+        <li>Bank Passbook</li>
+        <li>Passport Size Photograph</li>
+        <li>Mobile Number linked with Aadhaar</li>
+    </ul>
+</section>
+
+<section id="links">
+    <h2>Official Government Websites</h2>
+    <ul>
+        <li><a href="https://india.gov.in/" target="_blank">National Portal of India</a></li>
+        <li><a href="https://www.mygov.in/" target="_blank">MyGov India</a></li>
+        <li><a href="https://digitalindia.gov.in/" target="_blank">Digital India</a></li>
+        <li><a href="https://bharat.gov.in/" target="_blank">Bharat e-Gov</a></li>
+    </ul>
+</section>
+
+<section id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq">
+        <h4>How can I apply for government schemes?</h4>
+        <p>Visit the official scheme website and follow the application instructions.</p>
+
+        <h4>Are these websites trusted?</h4>
+        <p>Yes. All provided links are official Government of India portals.</p>
+
+        <h4>Where to submit documents?</h4>
+        <p>You can submit documents online or at your Gram Panchayat office.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Digital Gram Panchayat | For Educational & Public Awareness Use</p>
+</footer>
+
+<script>
+document.querySelectorAll(".faq h4").forEach(question => {
+    question.addEventListener("click", () => {
+        let answer = question.nextElementSibling;
+        answer.style.display = answer.style.display === "block" ? "none" : "block";
+    });
+});
+</script>
+
+</body>
+</html>
